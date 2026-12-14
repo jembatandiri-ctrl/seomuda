@@ -73,9 +73,37 @@ input,textarea{width:100%;padding:11px;border-radius:10px;border:1px solid var(-
 .jalan{animation:jalan 1s linear infinite}@keyframes jalan{to{stroke-dashoffset:-14}}
 @media(prefers-reduced-motion:reduce){.jalan{animation:none}.gerak{display:none}}
 footer{margin-top:56px;background:#101b4d;color:#fff;padding:28px 0}
-</style></head><body>
+
+.artsec{margin-top:56px}
+.artgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:22px}
+.artcard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.artcard .pic{display:block;line-height:0;background:#eef1ff}
+.artcard .pic svg{display:block;width:100%;height:auto}
+.artbody{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw span{font-size:11.5px;font-weight:600;color:var(--blue);background:#4f46e51a;border-radius:99px;padding:4px 9px}
+.artbody h3{font-size:19px;margin:0;line-height:1.25}
+.artbody h3 a{text-decoration:none}
+.artbody h3 a:hover{text-decoration:underline}
+.artbody p{margin:0;color:var(--mute);font-size:14.5px}
+.artbody ul{margin:0;padding-left:18px;color:var(--mute);font-size:14px}
+.artbody li{margin:3px 0}
+.artlinks{margin-top:auto;display:flex;flex-wrap:wrap;gap:14px;padding-top:8px;border-top:1px solid var(--line)}
+.artlinks a{font-weight:700;font-size:14px;text-decoration:underline}
+.artlinks a.wa{color:#12753b}
+@media(max-width:700px){.artgrid{grid-template-columns:1fr}}
+</style>
+<meta name="keywords" content="agen AI kantor virtual, admin AI WhatsApp, konten semi otomatis, setting AI bisnis, jasa digital marketing Sukabumi, chatbot WhatsApp, artikel SEO, kalender konten UMKM">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","headline":"Agen AI Kantor Virtual: Tim Marketing, Sales, dan Admin Bekerja Lebih Cepat","description":"Panduan agen AI kantor virtual: AI manajer membagi tugas ke tim marketing, sales, admin, dan riset. Setting AI untuk bisnis mulai Rp2 juta.","keywords":"agen AI kantor virtual, setting AI bisnis, asisten AI tim, otomasi kerja tim","author":{"@type":"Organization","name":"SEOMuda Store"},"publisher":{"@type":"Organization","name":"SEOMuda Store"},"mainEntityOfPage":"https://jasa.seomuda.id/#artikel-kantor-virtual","inLanguage":"id"},
+{"@type":"Article","headline":"Admin AI WhatsApp: Balas Chat Iklan Lebih Cepat dan Tingkatkan Closing","description":"Admin AI WhatsApp membalas chat iklan Meta, mengirim form order, dan follow up sampai closing. Setting admin AI WhatsApp mulai Rp1,5 juta.","keywords":"admin AI WhatsApp, chatbot WhatsApp bisnis, balas chat Meta Ads, follow up otomatis","author":{"@type":"Organization","name":"SEOMuda Store"},"publisher":{"@type":"Organization","name":"SEOMuda Store"},"mainEntityOfPage":"https://jasa.seomuda.id/#artikel-admin-ai-whatsapp","inLanguage":"id"},
+{"@type":"Article","headline":"Konten Semi Otomatis: Sistem Produksi Konten Harian untuk UMKM","description":"Sistem konten semi otomatis: AI menyiapkan gambar, video pendek, dan artikel SEO, lalu Anda menyetujui. Setting konten mulai Rp1 juta.","keywords":"konten semi otomatis, kalender konten UMKM, artikel SEO, video pendek brand","author":{"@type":"Organization","name":"SEOMuda Store"},"publisher":{"@type":"Organization","name":"SEOMuda Store"},"mainEntityOfPage":"https://jasa.seomuda.id/#artikel-konten-semi-otomatis","inLanguage":"id"}
+]}
+</script>
+</head><body>
 <header><div class="w"><a class="logo" href="#home"><img src="data:image/png;base64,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" alt="Logo SEOMuda">SEO<b>Muda</b> Store</a>
-<nav><a href="#produk">Produk</a><a href="#brand">Klien</a><a href="#konsep">Konsep AI</a></nav>
+<nav><a href="#produk">Produk</a><a href="#brand">Klien</a><a href="#artikel">Artikel</a><a href="#konsep">Konsep AI</a></nav>
 <a class="btn" href="#keranjang">🛒 Keranjang (<span id="n">0</span>)</a></div></header>
 <main class="w">
 <div id="home">
@@ -86,6 +114,98 @@ footer{margin-top:56px;background:#101b4d;color:#fff;padding:28px 0}
 <h2 id="konsep">Konsep AI yang kami pasang</h2><div class="grid" id="ide"></div>
 </div>
 <div id="view" hidden></div>
+
+<section id="artikel" class="artsec" aria-labelledby="artikel-judul">
+<h2 id="artikel-judul">Artikel &amp; Panduan</h2>
+<p>Panduan singkat memasang AI dan sistem konten di bisnis Anda, dari kantor virtual sampai admin WhatsApp.</p>
+<div class="artgrid">
+
+<article class="artcard" id="artikel-kantor-virtual">
+<a class="pic" href="#agen-kantor" aria-label="Lihat layanan Setting Agen AI Kantor Virtual">
+<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi agen AI kantor virtual membagi tugas ke tim marketing, sales, admin, dan riset">
+<rect width="400" height="200" fill="#eef1ff"/>
+<g stroke="#c7d2fe" stroke-width="2.5" stroke-dasharray="5 6" fill="none"><path d="M200 100L96 54"/><path d="M200 100L304 54"/><path d="M200 100L96 146"/><path d="M200 100L304 146"/></g>
+<g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle">
+<rect x="18" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="59" font-size="12" fill="#101b4d">AI Marketing</text>
+<rect x="226" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="59" font-size="12" fill="#101b4d">AI Sales</text>
+<rect x="18" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="151" font-size="12" fill="#101b4d">AI Admin</text>
+<rect x="226" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="151" font-size="12" fill="#101b4d">AI Riset</text>
+<circle cx="200" cy="100" r="44" fill="#4f46e5"/><text x="200" y="96" font-size="15" fill="#fff">AI</text><text x="200" y="114" font-size="9" fill="#ffc531">MANAJER</text>
+</g></svg>
+</a>
+<div class="artbody">
+<div class="kw"><span>agen AI kantor virtual</span><span>setting AI bisnis</span><span>asisten AI tim</span></div>
+<h3><a href="#agen-kantor">Agen AI Kantor Virtual: Tim Marketing, Sales, dan Admin Bekerja Lebih Cepat</a></h3>
+<p>Kantor virtual berbasis AI memberi setiap divisi asisten yang paham tugasnya. Anda cukup memberi satu instruksi, lalu AI manajer membagi pekerjaan ke agen marketing, sales, admin, dan riset sesuai peran masing-masing.</p>
+<ul>
+<li>Pemetaan peran dan tugas tiap tim</li>
+<li>Instruksi agen AI per divisi</li>
+<li>Pengetahuan bisnis: produk, SOP, dan gaya bahasa</li>
+<li>Pelatihan tim memakai kantor virtual</li>
+</ul>
+<p>Cocok untuk bisnis yang ingin timnya bergerak lebih cepat tanpa langsung menambah karyawan. Paket <a href="#agen-kantor">Setting Agen AI Kantor Virtual</a> mulai Rp2 juta.</p>
+<div class="artlinks"><a href="#agen-kantor">Lihat layanan</a><a class="wa" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Setting%20Agen%20AI%20Kantor%20Virtual" target="_blank" rel="noopener">Konsultasi WA</a></div>
+</div>
+</article>
+
+<article class="artcard" id="artikel-admin-ai-whatsapp">
+<a class="pic" href="#chat-wa" aria-label="Lihat layanan Setting Admin Agen AI WhatsApp">
+<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi admin AI WhatsApp membalas chat iklan dan mengirim form order">
+<rect width="400" height="200" fill="#e8f7ee"/>
+<g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="600">
+<rect x="36" y="28" width="150" height="42" rx="14" fill="#fff"/><text x="52" y="54" font-size="12" fill="#101b4d">Kak, masih promo?</text>
+<rect x="150" y="82" width="214" height="42" rx="14" fill="#d1fae5"/><text x="166" y="108" font-size="12" fill="#065f46">Masih, Kak. Mau pesan berapa?</text>
+<rect x="36" y="136" width="186" height="42" rx="14" fill="#fff"/><text x="52" y="162" font-size="12" fill="#101b4d">Siap, order dicatat</text>
+</g>
+<circle cx="352" cy="46" r="24" fill="#12753b"/><text x="352" y="51" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Plus Jakarta Sans',system-ui,sans-serif">WA</text>
+<path d="M322 152l8 8 16-18" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</a>
+<div class="artbody">
+<div class="kw"><span>admin AI WhatsApp</span><span>chatbot WhatsApp bisnis</span><span>follow up otomatis</span></div>
+<h3><a href="#chat-wa">Admin AI WhatsApp: Balas Chat Iklan Lebih Cepat dan Tingkatkan Closing</a></h3>
+<p>Chat dari iklan Meta sering masuk di luar jam kerja dan menumpuk. Admin AI WhatsApp menjawab pertanyaan harga, mengirim form order, lalu melakukan follow up sampai pelanggan memutuskan membeli.</p>
+<ul>
+<li>Skrip penjualan dan jawaban keberatan</li>
+<li>Penyambungan alur iklan Meta ke chat</li>
+<li>Aturan alih ke admin manusia</li>
+<li>Uji coba sebelum dipakai harian</li>
+</ul>
+<p>Balasan cepat membuat calon pembeli tidak pindah ke kompetitor. Paket <a href="#chat-wa">Setting Admin Agen AI WhatsApp</a> mulai Rp1,5 juta.</p>
+<div class="artlinks"><a href="#chat-wa">Lihat layanan</a><a class="wa" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Admin%20AI%20WhatsApp" target="_blank" rel="noopener">Konsultasi WA</a></div>
+</div>
+</article>
+
+<article class="artcard" id="artikel-konten-semi-otomatis">
+<a class="pic" href="#konten" aria-label="Lihat layanan Setting Konten Semi Otomatis">
+<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi sistem konten semi otomatis: gambar, video, artikel SEO, dan jadwal konten">
+<rect width="400" height="200" fill="#fff6dd"/>
+<g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle">
+<rect x="26" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="59" r="13" fill="#4f46e5"/><text x="126" y="64" font-size="12" fill="#101b4d">Gambar</text>
+<rect x="210" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="59" r="13" fill="#ffc531"/><text x="310" y="64" font-size="12" fill="#101b4d">Video</text>
+<rect x="26" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="141" r="13" fill="#34d399"/><text x="126" y="146" font-size="12" fill="#101b4d">Artikel SEO</text>
+<rect x="210" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="141" r="13" fill="#f472b6"/><text x="310" y="146" font-size="12" fill="#101b4d">Jadwal</text>
+</g>
+<path d="M300 150l7 7 14-15" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</a>
+<div class="artbody">
+<div class="kw"><span>konten semi otomatis</span><span>kalender konten UMKM</span><span>artikel SEO</span></div>
+<h3><a href="#konten">Konten Semi Otomatis: Sistem Produksi Konten Harian untuk UMKM</a></h3>
+<p>Konten semi otomatis adalah alur kerja di mana AI menyiapkan ide, gambar, carousel, video pendek, dan artikel SEO, lalu Anda tinggal menyetujui sebelum tayang. Hasilnya posting rutin tanpa menghabiskan waktu tim.</p>
+<ul>
+<li>Template gambar dan carousel sesuai brand</li>
+<li>Alur video pendek dan artikel SEO</li>
+<li>Kalender konten dan panduan pemakaian</li>
+<li>1 prompt untuk banyak kanal sosial media</li>
+</ul>
+<p>Cocok untuk pemilik bisnis dan admin sosmed yang ingin konsisten tampil. Paket <a href="#konten">Setting Konten Semi Otomatis</a> mulai Rp1 juta.</p>
+<div class="artlinks"><a href="#konten">Lihat layanan</a><a class="wa" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Setting%20Konten%20Semi%20Otomatis" target="_blank" rel="noopener">Konsultasi WA</a></div>
+</div>
+</article>
+
+</div>
+</section>
 </main>
 <footer><div class="w"><b>SEOMuda Store</b><p>Konsultan digital marketing dan AI untuk bisnis.<br>Kantor Virtual Kami: Bandung, Garut, Sukabumi<br>Admin WA: <a href="https://wa.me/6282123400027" target="_blank" rel="noopener">Andri Gunawan 0821-2340-0027</a> &middot; <a href="https://wa.me/6282299888450" target="_blank" rel="noopener">Aji Imam 0822-9988-8450</a></p></div></footer>
 <script>
