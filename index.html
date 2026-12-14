@@ -92,6 +92,25 @@ footer{margin-top:56px;background:#101b4d;color:#fff;padding:28px 0}
 .artlinks a{font-weight:700;font-size:14px;text-decoration:underline}
 .artlinks a.wa{color:#12753b}
 @media(max-width:700px){.artgrid{grid-template-columns:1fr}}
+
+.artbody .teaser{font-size:14.5px}
+.artbody .more{font-weight:700;font-size:14px;text-decoration:underline;color:var(--blue)}
+.fullart{display:none}
+.article{max-width:820px}
+.article .backlink{font-weight:700;text-decoration:underline;font-size:14px;display:inline-block;margin-bottom:6px}
+.article h1{font-size:clamp(24px,4vw,34px);margin:8px 0 6px}
+.article h2{font-size:22px;margin-top:34px;margin-bottom:8px}
+.article h3{font-size:18px;margin-top:24px;margin-bottom:6px}
+.article p{color:var(--ink);opacity:.92;font-size:16px;margin:0 0 12px}
+.article .ameta{color:var(--mute);font-size:13.5px;font-weight:600;opacity:1}
+.article .kw{margin:12px 0}
+.article .afig{border-radius:16px;overflow:hidden;margin:14px 0 4px;background:#eef1ff;line-height:0}
+.article .afig svg{display:block;width:100%;height:auto}
+.article ul,.article ol{padding-left:22px;margin:0 0 14px;color:var(--ink);opacity:.92}
+.article li{margin:6px 0;font-size:15.5px}
+.prodcta{margin-top:28px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.prodcta b{font-size:17px}
+.prodcta p{margin:0;color:var(--mute);font-size:14.5px;opacity:1}
 </style>
 <meta name="keywords" content="agen AI kantor virtual, admin AI WhatsApp, konten semi otomatis, setting AI bisnis, jasa digital marketing Sukabumi, chatbot WhatsApp, artikel SEO, kalender konten UMKM">
 <script type="application/ld+json">
@@ -115,95 +134,218 @@ footer{margin-top:56px;background:#101b4d;color:#fff;padding:28px 0}
 </div>
 <div id="view" hidden></div>
 
+
 <section id="artikel" class="artsec" aria-labelledby="artikel-judul">
 <h2 id="artikel-judul">Artikel &amp; Panduan</h2>
-<p>Panduan singkat memasang AI dan sistem konten di bisnis Anda, dari kantor virtual sampai admin WhatsApp.</p>
+<p>Panduan praktis memasang AI di bisnis Anda. Baca ringkasannya di sini, lalu buka artikel lengkapnya.</p>
 <div class="artgrid">
 
 <article class="artcard" id="artikel-kantor-virtual">
-<a class="pic" href="#agen-kantor" aria-label="Lihat layanan Setting Agen AI Kantor Virtual">
-<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi agen AI kantor virtual membagi tugas ke tim marketing, sales, admin, dan riset">
-<rect width="400" height="200" fill="#eef1ff"/>
-<g stroke="#c7d2fe" stroke-width="2.5" stroke-dasharray="5 6" fill="none"><path d="M200 100L96 54"/><path d="M200 100L304 54"/><path d="M200 100L96 146"/><path d="M200 100L304 146"/></g>
-<g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle">
-<rect x="18" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="59" font-size="12" fill="#101b4d">AI Marketing</text>
-<rect x="226" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="59" font-size="12" fill="#101b4d">AI Sales</text>
-<rect x="18" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="151" font-size="12" fill="#101b4d">AI Admin</text>
-<rect x="226" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="151" font-size="12" fill="#101b4d">AI Riset</text>
-<circle cx="200" cy="100" r="44" fill="#4f46e5"/><text x="200" y="96" font-size="15" fill="#fff">AI</text><text x="200" y="114" font-size="9" fill="#ffc531">MANAJER</text>
-</g></svg>
+<a class="pic" href="#artikel-kantor-virtual" aria-label="Baca artikel agen AI kantor virtual">
+<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi agen AI kantor virtual membagi tugas ke tim marketing, sales, admin, dan riset"><rect width="400" height="200" fill="#eef1ff"/><g stroke="#c7d2fe" stroke-width="2.5" stroke-dasharray="5 6" fill="none"><path d="M200 100L96 54"/><path d="M200 100L304 54"/><path d="M200 100L96 146"/><path d="M200 100L304 146"/></g><g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle"><rect x="18" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="59" font-size="12" fill="#101b4d">AI Marketing</text><rect x="226" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="59" font-size="12" fill="#101b4d">AI Sales</text><rect x="18" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="151" font-size="12" fill="#101b4d">AI Admin</text><rect x="226" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="151" font-size="12" fill="#101b4d">AI Riset</text><circle cx="200" cy="100" r="44" fill="#4f46e5"/><text x="200" y="96" font-size="15" fill="#fff">AI</text><text x="200" y="114" font-size="9" fill="#ffc531">MANAJER</text></g></svg>
 </a>
 <div class="artbody">
 <div class="kw"><span>agen AI kantor virtual</span><span>setting AI bisnis</span><span>asisten AI tim</span></div>
-<h3><a href="#agen-kantor">Agen AI Kantor Virtual: Tim Marketing, Sales, dan Admin Bekerja Lebih Cepat</a></h3>
-<p>Kantor virtual berbasis AI memberi setiap divisi asisten yang paham tugasnya. Anda cukup memberi satu instruksi, lalu AI manajer membagi pekerjaan ke agen marketing, sales, admin, dan riset sesuai peran masing-masing.</p>
-<ul>
-<li>Pemetaan peran dan tugas tiap tim</li>
-<li>Instruksi agen AI per divisi</li>
-<li>Pengetahuan bisnis: produk, SOP, dan gaya bahasa</li>
-<li>Pelatihan tim memakai kantor virtual</li>
-</ul>
-<p>Cocok untuk bisnis yang ingin timnya bergerak lebih cepat tanpa langsung menambah karyawan. Paket <a href="#agen-kantor">Setting Agen AI Kantor Virtual</a> mulai Rp2 juta.</p>
-<div class="artlinks"><a href="#agen-kantor">Lihat layanan</a><a class="wa" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Setting%20Agen%20AI%20Kantor%20Virtual" target="_blank" rel="noopener">Konsultasi WA</a></div>
+<h3><a href="#artikel-kantor-virtual">Agen AI Kantor Virtual: Tim Marketing, Sales, dan Admin Bekerja Lebih Cepat</a></h3>
+<p class="teaser">Kantor virtual berbasis AI menyusun agen per divisi dengan satu basis pengetahuan bersama. Hasilnya, pekerjaan berulang berpindah ke AI dan tim fokus pada keputusan.</p>
+<a class="more" href="#artikel-kantor-virtual">Baca selengkapnya &rarr;</a>
 </div>
 </article>
 
 <article class="artcard" id="artikel-admin-ai-whatsapp">
-<a class="pic" href="#chat-wa" aria-label="Lihat layanan Setting Admin Agen AI WhatsApp">
-<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi admin AI WhatsApp membalas chat iklan dan mengirim form order">
-<rect width="400" height="200" fill="#e8f7ee"/>
-<g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="600">
-<rect x="36" y="28" width="150" height="42" rx="14" fill="#fff"/><text x="52" y="54" font-size="12" fill="#101b4d">Kak, masih promo?</text>
-<rect x="150" y="82" width="214" height="42" rx="14" fill="#d1fae5"/><text x="166" y="108" font-size="12" fill="#065f46">Masih, Kak. Mau pesan berapa?</text>
-<rect x="36" y="136" width="186" height="42" rx="14" fill="#fff"/><text x="52" y="162" font-size="12" fill="#101b4d">Siap, order dicatat</text>
-</g>
-<circle cx="352" cy="46" r="24" fill="#12753b"/><text x="352" y="51" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Plus Jakarta Sans',system-ui,sans-serif">WA</text>
-<path d="M322 152l8 8 16-18" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<a class="pic" href="#artikel-admin-ai-whatsapp" aria-label="Baca artikel admin AI WhatsApp">
+<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi admin AI WhatsApp membalas chat iklan dan mengirim form order"><rect width="400" height="200" fill="#e8f7ee"/><g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="600"><rect x="36" y="28" width="150" height="42" rx="14" fill="#fff"/><text x="52" y="54" font-size="12" fill="#101b4d">Kak, masih promo?</text><rect x="150" y="82" width="214" height="42" rx="14" fill="#d1fae5"/><text x="166" y="108" font-size="12" fill="#065f46">Masih, Kak. Mau pesan berapa?</text><rect x="36" y="136" width="186" height="42" rx="14" fill="#fff"/><text x="52" y="162" font-size="12" fill="#101b4d">Siap, order dicatat</text></g><circle cx="352" cy="46" r="24" fill="#12753b"/><text x="352" y="51" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Plus Jakarta Sans',system-ui,sans-serif">WA</text><path d="M322 152l8 8 16-18" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <div class="artbody">
-<div class="kw"><span>admin AI WhatsApp</span><span>chatbot WhatsApp bisnis</span><span>follow up otomatis</span></div>
-<h3><a href="#chat-wa">Admin AI WhatsApp: Balas Chat Iklan Lebih Cepat dan Tingkatkan Closing</a></h3>
-<p>Chat dari iklan Meta sering masuk di luar jam kerja dan menumpuk. Admin AI WhatsApp menjawab pertanyaan harga, mengirim form order, lalu melakukan follow up sampai pelanggan memutuskan membeli.</p>
-<ul>
-<li>Skrip penjualan dan jawaban keberatan</li>
-<li>Penyambungan alur iklan Meta ke chat</li>
-<li>Aturan alih ke admin manusia</li>
-<li>Uji coba sebelum dipakai harian</li>
-</ul>
-<p>Balasan cepat membuat calon pembeli tidak pindah ke kompetitor. Paket <a href="#chat-wa">Setting Admin Agen AI WhatsApp</a> mulai Rp1,5 juta.</p>
-<div class="artlinks"><a href="#chat-wa">Lihat layanan</a><a class="wa" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Admin%20AI%20WhatsApp" target="_blank" rel="noopener">Konsultasi WA</a></div>
+<div class="kw"><span>admin AI WhatsApp</span><span>balas chat iklan</span><span>follow up closing</span></div>
+<h3><a href="#artikel-admin-ai-whatsapp">Admin AI WhatsApp: Balas Chat Iklan Lebih Cepat dan Tingkatkan Closing</a></h3>
+<p class="teaser">Chat dari iklan Meta dibalas dalam hitungan detik, form order terkirim, dan follow up berjalan bertingkat sampai pelanggan memutuskan.</p>
+<a class="more" href="#artikel-admin-ai-whatsapp">Baca selengkapnya &rarr;</a>
 </div>
 </article>
 
 <article class="artcard" id="artikel-konten-semi-otomatis">
-<a class="pic" href="#konten" aria-label="Lihat layanan Setting Konten Semi Otomatis">
-<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi sistem konten semi otomatis: gambar, video, artikel SEO, dan jadwal konten">
-<rect width="400" height="200" fill="#fff6dd"/>
-<g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle">
-<rect x="26" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="59" r="13" fill="#4f46e5"/><text x="126" y="64" font-size="12" fill="#101b4d">Gambar</text>
-<rect x="210" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="59" r="13" fill="#ffc531"/><text x="310" y="64" font-size="12" fill="#101b4d">Video</text>
-<rect x="26" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="141" r="13" fill="#34d399"/><text x="126" y="146" font-size="12" fill="#101b4d">Artikel SEO</text>
-<rect x="210" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="141" r="13" fill="#f472b6"/><text x="310" y="146" font-size="12" fill="#101b4d">Jadwal</text>
-</g>
-<path d="M300 150l7 7 14-15" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<a class="pic" href="#artikel-konten-semi-otomatis" aria-label="Baca artikel konten semi otomatis">
+<svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi sistem konten semi otomatis: gambar, video, artikel SEO, dan jadwal konten"><rect width="400" height="200" fill="#fff6dd"/><g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle"><rect x="26" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="59" r="13" fill="#4f46e5"/><text x="126" y="64" font-size="12" fill="#101b4d">Gambar</text><rect x="210" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="59" r="13" fill="#ffc531"/><text x="310" y="64" font-size="12" fill="#101b4d">Video</text><rect x="26" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="141" r="13" fill="#34d399"/><text x="126" y="146" font-size="12" fill="#101b4d">Artikel SEO</text><rect x="210" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="141" r="13" fill="#f472b6"/><text x="310" y="146" font-size="12" fill="#101b4d">Jadwal</text></g><path d="M300 150l7 7 14-15" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <div class="artbody">
 <div class="kw"><span>konten semi otomatis</span><span>kalender konten UMKM</span><span>artikel SEO</span></div>
-<h3><a href="#konten">Konten Semi Otomatis: Sistem Produksi Konten Harian untuk UMKM</a></h3>
-<p>Konten semi otomatis adalah alur kerja di mana AI menyiapkan ide, gambar, carousel, video pendek, dan artikel SEO, lalu Anda tinggal menyetujui sebelum tayang. Hasilnya posting rutin tanpa menghabiskan waktu tim.</p>
-<ul>
-<li>Template gambar dan carousel sesuai brand</li>
-<li>Alur video pendek dan artikel SEO</li>
-<li>Kalender konten dan panduan pemakaian</li>
-<li>1 prompt untuk banyak kanal sosial media</li>
-</ul>
-<p>Cocok untuk pemilik bisnis dan admin sosmed yang ingin konsisten tampil. Paket <a href="#konten">Setting Konten Semi Otomatis</a> mulai Rp1 juta.</p>
-<div class="artlinks"><a href="#konten">Lihat layanan</a><a class="wa" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Setting%20Konten%20Semi%20Otomatis" target="_blank" rel="noopener">Konsultasi WA</a></div>
+<h3><a href="#artikel-konten-semi-otomatis">Konten Semi Otomatis: Sistem Produksi Konten Harian untuk UMKM</a></h3>
+<p class="teaser">AI menyiapkan draf gambar, video pendek, dan artikel SEO, lalu Anda menyetujui sebelum tayang. Produksi konten jadi rutin tanpa lembur.</p>
+<a class="more" href="#artikel-konten-semi-otomatis">Baca selengkapnya &rarr;</a>
 </div>
 </article>
 
+</div>
+
+<div class="fullart" hidden aria-hidden="true">
+<article id="full-artikel-kantor-virtual">
+<a class="backlink" href="#artikel">&lsaquo; Semua artikel</a>
+<div class="kw"><span>agen AI kantor virtual</span><span>kantor virtual AI</span><span>setting AI bisnis</span><span>asisten AI tim</span></div>
+<h1>Agen AI Kantor Virtual: Cara Tim Marketing, Sales, dan Admin Bekerja Lebih Cepat</h1>
+<p class="ameta">Panduan SEOMuda &middot; sekitar 6 menit baca</p>
+<div class="afig"><svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi agen AI kantor virtual membagi tugas ke tim marketing, sales, admin, dan riset"><rect width="400" height="200" fill="#eef1ff"/><g stroke="#c7d2fe" stroke-width="2.5" stroke-dasharray="5 6" fill="none"><path d="M200 100L96 54"/><path d="M200 100L304 54"/><path d="M200 100L96 146"/><path d="M200 100L304 146"/></g><g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle"><rect x="18" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="59" font-size="12" fill="#101b4d">AI Marketing</text><rect x="226" y="32" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="59" font-size="12" fill="#101b4d">AI Sales</text><rect x="18" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="96" y="151" font-size="12" fill="#101b4d">AI Admin</text><rect x="226" y="124" width="156" height="44" rx="14" fill="#fff"/><text x="304" y="151" font-size="12" fill="#101b4d">AI Riset</text><circle cx="200" cy="100" r="44" fill="#4f46e5"/><text x="200" y="96" font-size="15" fill="#fff">AI</text><text x="200" y="114" font-size="9" fill="#ffc531">MANAJER</text></g></svg></div>
+<p>Banyak pemilik bisnis mengeluh waktunya habis untuk pekerjaan yang berulang: membalas chat, menyusun caption, mengecek laporan, dan mengingatkan tim. Kantor virtual berbasis AI mencoba menyelesaikan masalah itu dengan cara yang berbeda. Alih-alih menambah satu alat lagi, Anda menyusun tim kecil berisi agen AI yang punya peran jelas dan bekerja dalam satu alur yang sama.</p>
+<h2>Apa itu kantor virtual berbasis AI</h2>
+<p>Kantor virtual berbasis AI adalah kumpulan agen AI yang disusun menyerupai struktur tim di sebuah perusahaan. Ada satu agen yang berperan sebagai manajer, lalu beberapa agen lain menjalankan tugas spesifik: marketing, sales, admin, dan riset. Semua agen memakai satu basis pengetahuan yang sama, yaitu informasi produk, daftar harga, SOP, dan gaya bahasa bisnis Anda. Karena pengetahuan itu dibagi, jawaban antaragen tidak saling bertentangan. Anda memberi instruksi sekali di tingkat manajer, kemudian manajer membagi pekerjaan ke agen yang tepat, dan hasilnya kembali ke Anda untuk diperiksa.</p>
+<p>Perbedaan pentingnya dengan chatbot biasa terletak pada pembagian peran. Chatbot biasanya menjawab pertanyaan dalam satu kanal. Kantor virtual AI menyelesaikan rangkaian pekerjaan yang saling bergantung, misalnya menyusun rencana konten, lalu menerjemahkannya menjadi caption, lalu menjadwalkan unggahan, dan akhirnya melaporkan hasilnya.</p>
+<h2>Kenapa bisnis membutuhkannya</h2>
+<p>Pekerjaan yang paling menyita waktu biasanya bukan pekerjaan strategis, melainkan pekerjaan pengulangan. Menjawab pertanyaan yang sama, menyalin data dari satu tempat ke tempat lain, atau menyusun laporan mingguan. Jika semuanya dikerjakan manual, tim kehabisan energi sebelum sampai ke pekerjaan yang benar-benar menambah pendapatan. Kantor virtual AI mengambil bagian pengulangan itu, sehingga manusia bisa fokus pada keputusan, penawaran, dan hubungan dengan pelanggan.</p>
+<ul>
+<li>Waktu respons lebih cepat karena tugas tidak menunggu antrean orang.</li>
+<li>Kualitas jawaban lebih konsisten karena memakai SOP yang sama.</li>
+<li>Pengetahuan bisnis tidak hilang ketika karyawan resign atau cuti panjang.</li>
+<li>Biaya per tugas lebih murah dibanding menambah orang khusus untuk pekerjaan berulang.</li>
+</ul>
+<h2>Empat agen AI yang paling sering dipasang</h2>
+<p>Dalam praktik, empat peran berikut paling cepat memberi hasil dan paling mudah diukur.</p>
+<ul>
+<li><b>AI Marketing</b> menyusun ide konten, caption, dan rencana kampanye berdasarkan produk yang dijual.</li>
+<li><b>AI Sales</b> menyiapkan skrip penawaran, menjawab keberatan, dan mengingatkan follow up.</li>
+<li><b>AI Admin</b> merapikan pesanan, menjawab pertanyaan operasional, dan menyusun rekap harian.</li>
+<li><b>AI Riset</b> mengumpulkan informasi pasar, membandingkan pesaing, dan merangkum temuan.</li>
+</ul>
+<h2>Bagaimana proses pemasangannya</h2>
+<ol>
+<li><b>Pemetaan peran.</b> Kami memetakan pekerjaan berulang di bisnis Anda dan memutuskan peran mana yang layak diisi agen.</li>
+<li><b>Penyusunan instruksi.</b> Setiap agen mendapat instruksi tertulis: tugas, batasan, format jawaban, dan kapan harus mengalihkan ke manusia.</li>
+<li><b>Pengisian pengetahuan.</b> Dokumen produk, daftar harga, SOP, dan contoh percakapan dimasukkan sebagai rujukan bersama.</li>
+<li><b>Pelatihan dan uji coba.</b> Tim mencoba agen pada kasus nyata, memberi koreksi, lalu agen dipakai sebagai bagian dari rutinitas.</li>
+</ol>
+<h2>Contoh alur kerja satu hari</h2>
+<p>Pagi hari, agen admin merangkum pesanan masuk semalam dan menandai pesanan yang perlu dikonfirmasi. Agen marketing menyiapkan tiga opsi konten berdasarkan kalender yang sudah disetujui. Sepanjang hari, agen sales membalas pertanyaan awal dan mengirim form order, sementara agen riset memantau percakapan pasar dan mencatat keberatan yang sering muncul. Sore hari, manajer AI menggabungkan laporan semua agen menjadi satu ringkasan singkat. Anda membaca ringkasan itu, memberi keputusan, lalu tim manusia mengerjakan bagian yang butuh sentuhan personal seperti negosiasi harga khusus atau kunjungan langsung.</p>
+<h2>Kesalahan yang sering terjadi</h2>
+<ul>
+<li>Memberi instruksi terlalu umum, sehingga jawaban agen terasa generik dan tidak menjual.</li>
+<li>Tidak menentukan batas kapan agen harus berhenti dan memanggil manusia.</li>
+<li>Memasukkan semua dokumen tanpa merapikan, sehingga rujukan saling bertentangan.</li>
+<li>Langsung memakai agen untuk semua hal tanpa periode uji coba dan koreksi.</li>
+</ul>
+<h2>Siapa yang cocok memakai layanan ini</h2>
+<p>Layanan ini paling terasa untuk bisnis yang sudah punya alur kerja jelas tetapi timnya kewalahan oleh volume. Toko online dengan chat masuk ratusan per hari, agensi yang mengelola banyak klien, atau UMKM yang ingin naik kelas tanpa langsung menambah karyawan. Jika bisnis Anda belum punya SOP sama sekali, pemasangan tetap bisa dilakukan, tetapi dimulai dari perapian alur kerja lebih dulu agar hasilnya tidak sekadar menambah kekacauan.</p>
+<div class="prodcta">
+<b>Layanan terkait: Setting Agen AI (Kantor Virtual)</b>
+<p>Pemetaan peran, instruksi agen per divisi, pengisian pengetahuan bisnis, dan pelatihan tim. Mulai Rp2 juta.</p>
+<div class="row"><a class="btn" href="#agen-kantor">Lihat detail layanan</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Setting%20Agen%20AI%20Kantor%20Virtual">Konsultasi WA</a></div>
+</div>
+</article>
+<article id="full-artikel-admin-ai-whatsapp">
+<a class="backlink" href="#artikel">&lsaquo; Semua artikel</a>
+<div class="kw"><span>admin AI WhatsApp</span><span>chatbot WhatsApp bisnis</span><span>balas chat iklan Meta</span><span>follow up otomatis</span></div>
+<h1>Admin AI WhatsApp: Balas Chat Iklan Lebih Cepat dan Tingkatkan Closing</h1>
+<p class="ameta">Panduan SEOMuda &middot; sekitar 6 menit baca</p>
+<div class="afig"><svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi admin AI WhatsApp membalas chat iklan dan mengirim form order"><rect width="400" height="200" fill="#e8f7ee"/><g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="600"><rect x="36" y="28" width="150" height="42" rx="14" fill="#fff"/><text x="52" y="54" font-size="12" fill="#101b4d">Kak, masih promo?</text><rect x="150" y="82" width="214" height="42" rx="14" fill="#d1fae5"/><text x="166" y="108" font-size="12" fill="#065f46">Masih, Kak. Mau pesan berapa?</text><rect x="36" y="136" width="186" height="42" rx="14" fill="#fff"/><text x="52" y="162" font-size="12" fill="#101b4d">Siap, order dicatat</text></g><circle cx="352" cy="46" r="24" fill="#12753b"/><text x="352" y="51" font-size="12" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Plus Jakarta Sans',system-ui,sans-serif">WA</text><path d="M322 152l8 8 16-18" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<p>Iklan Meta sering mendatangkan chat dalam jumlah besar, tetapi banyak bisnis kehilangan calon pembeli justru di tahap balasan pertama. Calon pembeli yang menunggu terlalu lama biasanya pindah ke penjual lain yang membalas lebih cepat. Admin AI WhatsApp dirancang untuk menutup celah itu: menjawab pertanyaan awal, mengirim form order, dan melakukan follow up tanpa menunggu admin manusia bangun atau online.</p>
+<h2>Masalah yang muncul ketika chat dibalas manual</h2>
+<p>Ketika volume iklan naik, admin manusia biasanya menjadi titik tersempit. Chat masuk bersamaan, pertanyaannya berulang, dan tidak semua admin hafal detail produk. Akibatnya muncul beberapa masalah yang sangat umum.</p>
+<ul>
+<li>Chat menumpuk di luar jam kerja dan baru dibalas keesokan harinya.</li>
+<li>Jawaban berbeda antaradmin untuk pertanyaan yang sama.</li>
+<li>Follow up terlewat karena tidak ada pengingat otomatis.</li>
+<li>Data calon pembeli hilang karena percakapan berpindah-pindah perangkat.</li>
+</ul>
+<h2>Apa yang dikerjakan admin AI WhatsApp</h2>
+<p>Admin AI WhatsApp bekerja sebagai lapisan pertama percakapan. Ia tidak menggantikan admin manusia, tetapi mengambil bagian yang paling berulang dan paling terukur.</p>
+<ul>
+<li>Menjawab pertanyaan produk, harga, stok, dan cara pemesanan.</li>
+<li>Mengirim katalog atau gambar produk sesuai permintaan.</li>
+<li>Mengisi form order dan merangkum data pembeli.</li>
+<li>Melakukan follow up bertingkat pada calon pembeli yang belum memutuskan.</li>
+<li>Mengalihkan percakapan ke admin manusia ketika topiknya sensitif atau butuh negosiasi.</li>
+</ul>
+<h2>Alur kerja dari iklan sampai closing</h2>
+<ol>
+<li><b>Iklan tayang.</b> Calon pembeli menekan tombol WhatsApp pada iklan Meta.</li>
+<li><b>AI menyambut.</b> Pesan pembuka dikirim dalam hitungan detik, menyebut produk yang diiklankan agar percakapan terasa relevan.</li>
+<li><b>AI menggali kebutuhan.</b> Pertanyaan singkat membantu menentukan varian, jumlah, dan lokasi pengiriman.</li>
+<li><b>Form order dikirim.</b> Setelah kebutuhan jelas, AI mengirim tautan form atau merangkum pesanan langsung di chat.</li>
+<li><b>Follow up terjadwal.</b> Jika belum ada keputusan, AI mengirim pengingat pada jam yang sudah ditentukan.</li>
+</ol>
+<h2>Follow up bertingkat yang tidak terasa mengganggu</h2>
+<p>Follow up yang baik bukan mengirim pesan terus-menerus, melainkan muncul pada waktu yang tepat dengan alasan yang jelas. Pola yang paling sering dipakai adalah tiga tahap.</p>
+<ul>
+<li><b>Tahap pertama</b> dikirim beberapa jam setelah percakapan berhenti, menanyakan apakah masih ada yang ingin ditanyakan.</li>
+<li><b>Tahap kedua</b> dikirim keesokan hari dengan pengingat promo atau ketersediaan stok.</li>
+<li><b>Tahap ketiga</b> dikirim setelah beberapa hari dengan penawaran terakhir, lalu percakapan ditutup dengan sopan.</li>
+</ul>
+<h2>Kapan percakapan harus dialihkan ke manusia</h2>
+<ul>
+<li>Pelanggan meminta harga khusus atau diskon di luar ketentuan.</li>
+<li>Ada keluhan, komplain, atau permintaan pengembalian dana.</li>
+<li>Pertanyaan teknis yang tidak ada di basis pengetahuan.</li>
+<li>Pelanggan meminta bicara langsung dengan admin.</li>
+</ul>
+<h2>Metrik yang perlu dipantau</h2>
+<p>Tanpa pengukuran, admin AI hanya terasa seperti fitur tambahan. Beberapa angka berikut cukup untuk menilai apakah sistemnya bekerja.</p>
+<ul>
+<li>Waktu respons pertama, dihitung dari pesan masuk sampai balasan pertama.</li>
+<li>Persentase chat yang terjawab tanpa bantuan manusia.</li>
+<li>Rasio form order yang terisi dibanding jumlah chat.</li>
+<li>Closing rate, yaitu perbandingan pesanan jadi dengan jumlah percakapan.</li>
+<li>Biaya per closing dibandingkan sebelum sistem dipakai.</li>
+</ul>
+<h2>Tips implementasi agar tidak kaku</h2>
+<p>Mulailah dari skrip yang singkat dan bahasa yang mirip dengan gaya admin Anda. Uji pada satu kampanye lebih dulu, lalu bandingkan hasilnya dengan periode sebelumnya. Simpan contoh percakapan yang berhasil dan yang gagal, karena keduanya adalah bahan perbaikan. Terakhir, selalu sediakan jalan keluar ke manusia agar pelanggan tidak merasa terjebak berbicara dengan mesin.</p>
+<div class="prodcta">
+<b>Layanan terkait: Setting Admin Agen AI WhatsApp</b>
+<p>Skrip penjualan, jawaban keberatan, penyambungan Meta Ads, aturan alih ke admin manusia, dan uji coba. Mulai Rp1,5 juta.</p>
+<div class="row"><a class="btn" href="#chat-wa">Lihat detail layanan</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Admin%20AI%20WhatsApp">Konsultasi WA</a></div>
+</div>
+</article>
+<article id="full-artikel-konten-semi-otomatis">
+<a class="backlink" href="#artikel">&lsaquo; Semua artikel</a>
+<div class="kw"><span>konten semi otomatis</span><span>kalender konten UMKM</span><span>artikel SEO</span><span>video pendek brand</span></div>
+<h1>Konten Semi Otomatis: Sistem Produksi Konten Harian untuk UMKM</h1>
+<p class="ameta">Panduan SEOMuda &middot; sekitar 6 menit baca</p>
+<div class="afig"><svg viewBox="0 0 400 200" role="img" aria-label="Ilustrasi sistem konten semi otomatis: gambar, video, artikel SEO, dan jadwal konten"><rect width="400" height="200" fill="#fff6dd"/><g font-family="'Plus Jakarta Sans',system-ui,sans-serif" font-weight="700" text-anchor="middle"><rect x="26" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="59" r="13" fill="#4f46e5"/><text x="126" y="64" font-size="12" fill="#101b4d">Gambar</text><rect x="210" y="26" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="59" r="13" fill="#ffc531"/><text x="310" y="64" font-size="12" fill="#101b4d">Video</text><rect x="26" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="60" cy="141" r="13" fill="#34d399"/><text x="126" y="146" font-size="12" fill="#101b4d">Artikel SEO</text><rect x="210" y="108" width="164" height="66" rx="12" fill="#fff"/><circle cx="244" cy="141" r="13" fill="#f472b6"/><text x="310" y="146" font-size="12" fill="#101b4d">Jadwal</text></g><path d="M300 150l7 7 14-15" stroke="#12753b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<p>Masalah utama konten biasanya bukan kekurangan ide, melainkan eksekusi yang tidak konsisten. Banyak bisnis sudah tahu harus posting rutin, tetapi berhenti di tengah jalan karena produksinya melelahkan. Sistem konten semi otomatis memindahkan bagian yang berulang ke AI, lalu menyisakan bagian yang butuh selera dan tanggung jawab kepada manusia.</p>
+<h2>Kenapa konsistensi konten sulit</h2>
+<p>Produksi satu konten terlihat sederhana, tetapi sebenarnya terdiri dari banyak langkah kecil. Mencari ide, menulis caption, mencari gambar, mengatur ukuran, menyiapkan jadwal, lalu mengunggah. Ketika langkah-langkah itu dikerjakan satu per satu secara manual, satu konten bisa memakan waktu berjam-jam. Jika harus dilakukan setiap hari untuk beberapa kanal sekaligus, tim cepat kehabisan tenaga dan akhirnya berhenti.</p>
+<ul>
+<li>Ide dicari ulang setiap hari sehingga waktu habis di tahap awal.</li>
+<li>Desain dan caption dibuat dari nol tanpa template.</li>
+<li>Jadwal tayang tidak tercatat sehingga unggahan tidak teratur.</li>
+<li>Konten SEO dan video pendek sering terlewat karena dianggap pekerjaan terpisah.</li>
+</ul>
+<h2>Apa arti semi otomatis</h2>
+<p>Semi otomatis berarti AI mengerjakan bagian penyusunan, sedangkan manusia memegang keputusan akhir. AI menghasilkan draf gambar, carousel, naskah video pendek, dan artikel SEO berdasarkan brief yang sudah ditentukan. Anda memeriksa, mengoreksi nada bicara, lalu menyetujui. Karena ada tahap persetujuan, hasilnya tetap sesuai brand dan tidak terasa seperti konten massal.</p>
+<h2>Alur kerja sistem konten</h2>
+<ol>
+<li><b>Brief dan kalender.</b> Tema bulanan dan target kanal disusun lebih dulu.</li>
+<li><b>Produksi draf.</b> AI membuat draf visual dan tulisan sesuai brief.</li>
+<li><b>Persetujuan.</b> Anda menandai draf yang layak, memberi catatan, dan menolak yang tidak sesuai.</li>
+<li><b>Penjadwalan.</b> Konten yang disetujui masuk kalender dan siap diunggah.</li>
+<li><b>Evaluasi.</b> Hasil tiap konten dicatat untuk memperbaiki brief berikutnya.</li>
+</ol>
+<h2>Empat jenis konten yang dihasilkan</h2>
+<ul>
+<li><b>Gambar dan carousel</b> untuk Instagram, Facebook, dan Threads dengan template sesuai brand.</li>
+<li><b>Video pendek</b> dengan naskah, urutan adegan, dan teks di layar.</li>
+<li><b>Artikel SEO</b> yang disusun dari kata kunci produk dan pertanyaan yang sering dicari calon pembeli.</li>
+<li><b>Konten jadwal</b> seperti pengumuman promo, hari besar, dan pengingat musiman.</li>
+</ul>
+<h2>Peran manusia tetap di depan</h2>
+<p>Walaupun AI menyusun draf, keputusan tetap di tangan Anda. Nada bicara, klaim produk, dan hal-hal yang menyangkut kepercayaan pelanggan tidak boleh diserahkan sepenuhnya pada mesin. Tahap persetujuan bukan formalitas, melainkan tempat Anda menjaga suara brand. Dalam praktiknya, banyak bisnis justru menjadi lebih konsisten karena semua konten melewati satu titik pemeriksaan yang sama.</p>
+<h2>SEO dan jadwal terbit</h2>
+<p>Konten SEO bekerja paling baik ketika diterbitkan rutin dan saling terhubung. Satu artikel sebaiknya membahas satu pertanyaan utama, memakai judul yang jelas, dan menautkan ke halaman layanan yang relevan. Setelah artikel terbit, tautan internal dari halaman lain membantu mesin pencari memahami hubungan antarhalaman. Jadwal terbit yang teratur juga membuat proses evaluasi lebih mudah karena Anda bisa membandingkan performa antarperiode.</p>
+<h2>Contoh satu minggu produksi konten</h2>
+<p>Senin dipakai untuk menyetujui brief dan kalender. Selasa sampai Rabu, AI menyiapkan draf gambar dan carousel. Kamis dipakai untuk merekam atau menyusun video pendek dari naskah yang sudah ada. Jumat menjadi waktu persetujuan akhir dan penjadwalan untuk pekan berikutnya. Dengan pola ini, tim tidak lagi bekerja secara panik setiap hari, karena produksi bergerak satu pekan di depan jadwal tayang.</p>
+<h2>Metrik yang dipakai</h2>
+<ul>
+<li>Jumlah konten terbit dibanding target per pekan.</li>
+<li>Waktu produksi per konten sebelum dan sesudah sistem dipakai.</li>
+<li>Jangkauan dan interaksi per jenis konten.</li>
+<li>Jumlah kunjungan dari mesin pencari ke artikel SEO.</li>
+<li>Jumlah chat atau pesanan yang berasal dari konten.</li>
+</ul>
+<h2>Siapa yang cocok memakai layanan ini</h2>
+<p>Sistem ini cocok untuk pemilik bisnis yang ingin hadir rutin di sosial media tetapi tidak punya tim konten penuh waktu, serta untuk admin sosial media yang kewalahan menyiapkan bahan setiap hari. Jika bisnis Anda sudah punya identitas visual dasar, pemasangan bisa lebih cepat karena template tinggal disesuaikan.</p>
+<div class="prodcta">
+<b>Layanan terkait: Setting Konten Semi Otomatis</b>
+<p>Template gambar dan carousel, alur video pendek, alur artikel SEO, serta kalender konten dan panduan pemakaian. Mulai Rp1 juta.</p>
+<div class="row"><a class="btn" href="#konten">Lihat detail layanan</a><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/6282123400027?text=Halo%20SEOMuda%2C%20saya%20mau%20tanya%20Setting%20Konten%20Semi%20Otomatis">Konsultasi WA</a></div>
+</div>
+</article>
 </div>
 </section>
 </main>
@@ -273,8 +415,8 @@ if(!it.length)return `<div class="box"><h2 style="margin:0">Keranjang masih koso
 return `<div class="box"><h2 style="margin:0">Keranjang</h2>${it.map(p=>`<div class="item"><span>${p.n}<br><b>mulai ${rp(p.h)}</b></span><button data-del="${p.id}">Hapus</button></div>`).join('')}<p class="price"><small>estimasi mulai </small>${rp(it.reduce((a,p)=>a+p.h,0))}</p></div>
 <div class="box"><h3>Form order</h3>${[['nama','Nama','text'],['hp','Nomor WA','tel'],['bisnis','Nama atau jenis bisnis','text']].map(f=>`<label>${f[1]}<input data-f="${f[0]}" type="${f[2]}"></label>`).join('')}<label>Kebutuhan (opsional)<textarea data-f="note" rows="3"></textarea></label>
 <a class="btn wa" id="send" target="_blank" rel="noopener" href="${wa(order())}">Kirim order via WA</a><p id="err" role="alert"></p></div>`}
-function route(){const h=location.hash.slice(1),p=P.find(x=>x.id===h),v=$('#view'),other=p||h==='keranjang';
-$('#home').hidden=!!other;v.hidden=!other;
+function route(){const h=location.hash.slice(1),p=P.find(x=>x.id===h),fa=document.getElementById('full-'+h),v=$('#view'),other=p||fa||h==='keranjang';
+$('#home').hidden=!!other;$('#artikel').hidden=!!other;v.hidden=!other;if(fa){v.innerHTML='<div class="box article">'+fa.innerHTML+'</div>';scrollTo(0,0);return;}
 if(p)v.innerHTML=`<div class="box"><a href="#produk">‹ Semua produk</a><h1 style="margin-top:14px">${p.n}</h1><p>${p.d}</p>${p.id==='agen-kantor'?`<div style="background:#4f46e5;border-radius:20px;padding:14px;margin-bottom:14px">${office()}</div>`:''}${p.id==='konten'?`<div style="background:#4f46e5;border-radius:20px;margin-bottom:8px">${sim()}</div><p><small>Gambaran cara kerja. Dukungan posting otomatis tiap platform mengikuti jenis akun dan tools yang dipakai.</small></p>`:''}${p.id==='chat-wa'?`${sales(true)}<p><small>Semua angka adalah contoh simulasi, bukan janji hasil. Budget iklan dibayar terpisah dari biaya jasa.</small></p>`:''}${p.id==='riset'?`${riset(true)}<p><small>Semua angka adalah contoh simulasi. Potensi pasar bukan jaminan omzet atau laba.</small></p>`:''}${flow(p)}<h3 style="margin-top:22px">Yang Anda dapatkan</h3><ul>${p.g.map(x=>`<li>${x}</li>`).join('')}</ul><h3>Cocok untuk</h3><p>${p.c}</p>${price(p)}<p>Harga akhir mengikuti ruang lingkup, disepakati saat konsultasi.</p><div class="row"><button class="btn" data-add="${p.id}">+ Keranjang & isi form</button>${tanya(p)}</div></div>`;
 else if(other){v.innerHTML=cartView();v.querySelectorAll('[data-f]').forEach(e=>e.value=form[e.dataset.f]||'')}
 if(other)scrollTo(0,0);else if(h&&h!=='home')$('#'+CSS.escape(h))?.scrollIntoView();else scrollTo(0,0)}
